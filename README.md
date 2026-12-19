@@ -2,7 +2,7 @@
   <img src="assets/profile-banner.svg" alt="Khalid Yahia Abdalla — AI Engineering and Full-Stack Development" width="100%" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/khalidyahia516"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F85149?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:khalodi516@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-30363D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:khalid.yahia.abdalla516@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-30363D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/kldyahia"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-30363D?style=for-the-badge&logo=github&logoColor=white" /></a>
   <br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=F07178&center=true&vCenter=true&width=820&lines=AI+ENGINEERING+%C3%97+FULL-STACK+DEVELOPMENT;Agentic+AI+%26+Multi-Agent+Systems;Backend+APIs+%26+Application+Integration;RAG%2C+LLMs+%26+Workflow+Automation" alt="Typing introduction" />
@@ -114,7 +114,7 @@ PHP fundamentals · Laravel (currently developing practical skills)
 ## connect --with-me
 
 <div align="center">
-  <a href="mailto:khalodi516@gmail.com">khalodi516@gmail.com</a> ·
+  <a href="mailto:khalid.yahia.abdalla516@gmail.com">khalid.yahia.abdalla516@gmail.com</a> ·
   <a href="https://www.linkedin.com/in/khalidyahia516">LinkedIn</a> ·
   <a href="https://github.com/kldyahia">GitHub</a>
 </div>
