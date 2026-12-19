@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Khalid Yahia Abdalla — AI Engineering and Full-Stack Development" width="100%" />
+  <img src="khalid-profile-banner-final.png" alt="Khalid Yahia Abdalla — AI Engineering and Full-Stack Development" width="100%" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/khalidyahia516"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F85149?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:khalid.yahia.abdalla516@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-30363D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
