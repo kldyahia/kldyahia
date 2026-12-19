@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Khalid Yahia Abdalla — AI Engineering" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Khalid Yahia Abdalla — AI Engineering and Full-Stack Development" width="100%" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/khalidyahia516"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F85149?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:khalodi516@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-30363D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/kldyahia"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-30363D?style=for-the-badge&logo=github&logoColor=white" /></a>
   <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=F07178&center=true&vCenter=true&width=760&lines=Agentic+AI+%26+Multi-Agent+Systems;LLM+Applications+%26+RAG;AI+Backends+%26+Workflow+Automation" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=F07178&center=true&vCenter=true&width=820&lines=AI+ENGINEERING+%C3%97+FULL-STACK+DEVELOPMENT;Agentic+AI+%26+Multi-Agent+Systems;Backend+APIs+%26+Application+Integration;RAG%2C+LLMs+%26+Workflow+Automation" alt="Typing introduction" />
   <br/>
   <img src="https://komarev.com/ghpvc/?username=kldyahia&style=flat-square&color=8f1d2c&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
@@ -14,17 +14,34 @@
 
 ## whoami — About Me
 
-I'm **Khalid Yahia Abdalla**, a Computer Science student at **Ain Shams University** focused on **AI Engineering, Agentic AI, LLM applications, and Retrieval-Augmented Generation**.
+I'm **Khalid Yahia Abdalla**, a Computer Science student at **Ain Shams University** interested in building complete software products where **AI engineering meets full-stack development**.
 
-I enjoy turning AI capabilities into practical software: stateful agent workflows, retrieval-grounded applications, API-driven services, and automation that keeps people in control. My approach combines AI engineering with backend development, system design, and careful validation.
+My work spans AI-powered applications, backend services, REST API design and integration, interactive application interfaces, and workflow automation. I enjoy connecting the pieces — from a user-facing interface to backend logic, retrieval systems, and AI-powered workflows — while keeping systems structured, testable, and maintainable.
 
 ```text
-FOCUS
-├── Agentic AI       → stateful workflows, multi-agent orchestration, human review
-├── LLM Applications → structured outputs, grounded generation, local inference
-├── Retrieval        → RAG, embeddings, semantic search, vector databases
-└── Engineering      → FastAPI, REST APIs, Docker, workflow automation
+BUILDING ACROSS THE STACK
+├── Frontend      → JavaScript, HTML/CSS fundamentals, Streamlit interfaces
+├── Backend       → Python, FastAPI, REST APIs, validation, async processing
+├── AI Layer      → LLM applications, Agentic AI, LangGraph, RAG
+├── Data          → SQL, Qdrant, embeddings, semantic retrieval
+└── Integration   → Docker, n8n, API integration, workflow automation
 ```
+
+## ./architecture — How I Connect the Pieces
+
+<div align="center">
+  <img src="https://img.shields.io/badge/USER_INTERFACE-151820?style=for-the-badge&labelColor=8f1d2c" />
+  <br/> <sub>Web UI · Streamlit · JavaScript / HTML / CSS foundations</sub>
+  <br/><br/> <strong>↓ API requests / responses</strong> <br/><br/>
+  <img src="https://img.shields.io/badge/BACKEND_SERVICES-151820?style=for-the-badge&labelColor=8f1d2c" />
+  <br/> <sub>Python · FastAPI · REST · Validation · Async jobs</sub>
+  <br/><br/> <strong>↓ orchestration / retrieval</strong> <br/><br/>
+  <img src="https://img.shields.io/badge/AI_AND_DATA_LAYER-151820?style=for-the-badge&labelColor=8f1d2c" />
+  <br/> <sub>LLMs · LangGraph · RAG · Embeddings · Qdrant</sub>
+  <br/><br/> <strong>↓ automation / deployment</strong> <br/><br/>
+  <img src="https://img.shields.io/badge/INTEGRATION_AND_DELIVERY-151820?style=for-the-badge&labelColor=8f1d2c" />
+  <br/> <sub>n8n · Docker · API integrations · Workflow automation</sub>
+</div>
 
 ## ./selected-work — Featured Projects
 
@@ -33,13 +50,13 @@ FOCUS
     <td width="50%" valign="top">
       <h3>01 · Content Approval Pipeline</h3>
       <a href="https://github.com/kldyahia/Ai-agent-content-approval"><strong>Ai-agent-content-approval ↗</strong></a>
-      <p>A stateful multi-agent workflow for drafting, critique, revision, and human approval. Includes RAG grounding, persistent checkpoints, version history, bounded revision loops, and security/evaluation workflows.</p>
+      <p>A stateful multi-agent application for drafting, critique, revision, and human approval. Includes a Streamlit interface, orchestrated workflow, RAG grounding, persistent checkpoints, version history, bounded revision loops, and security/evaluation workflows.</p>
       <p><sub>Python · LangGraph · LlamaIndex · FastAPI · Streamlit · Pydantic · SQLite · n8n</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Autonomous Research API</h3>
       <a href="https://github.com/kldyahia/Ai-research-automation"><strong>Ai-research-automation ↗</strong></a>
-      <p>Turns an autonomous research workflow into an API service with synchronous, streaming, and background execution, job tracking, validation, rate limiting, and scheduled n8n automation with email notifications.</p>
+      <p>Exposes an autonomous research workflow through backend APIs with synchronous, streaming, and background execution, job tracking, request validation, rate limiting, and n8n automation with email notifications.</p>
       <p><sub>Python · FastAPI · Pydantic · Async Jobs · Streaming · n8n</sub></p>
     </td>
   </tr>
@@ -47,7 +64,7 @@ FOCUS
     <td width="50%" valign="top">
       <h3>03 · CV Intelligence Matcher</h3>
       <a href="https://github.com/kldyahia/CV-Intelligence-Matcher"><strong>CV-Intelligence-Matcher ↗</strong></a>
-      <p>A local-first resume intelligence application that extracts PDF content, creates semantic chunks and embeddings, searches with Qdrant, and generates context-grounded answers using Ollama/Mistral. Supports Arabic and English queries.</p>
+      <p>A local-first resume intelligence application with PDF extraction, semantic chunking, embeddings, Qdrant vector search, and context-grounded answers using Ollama/Mistral. Includes API endpoints and an interactive interface, with Arabic and English querying.</p>
       <p><sub>Python · FastAPI · RAG · Hugging Face · Qdrant · Ollama · Mistral · Docker</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -61,17 +78,20 @@ FOCUS
 
 ## tech --stack — Technologies
 
+**Frontend & Application Interfaces**  
+![JavaScript](https://img.shields.io/badge/JavaScript-1C1C1C?style=flat-square&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-1C1C1C?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1C1C1C?style=flat-square&logo=css3&logoColor=1572B6) ![Streamlit](https://img.shields.io/badge/Streamlit-1C1C1C?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+
+**Backend & API Engineering**  
+![Python](https://img.shields.io/badge/Python-1C1C1C?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1C1C1C?style=flat-square&logo=fastapi&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-1C1C1C?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1C1C1C?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-1C1C1C?style=flat-square&logo=docker&logoColor=white)
+
 **Agentic AI & LLMs**  
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C1C1C?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C1C1C?style=flat-square) ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-1C1C1C?style=flat-square) ![OpenAI API](https://img.shields.io/badge/OpenAI_APIs-1C1C1C?style=flat-square&logo=openai&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-1C1C1C?style=flat-square)
 
-**Retrieval & Local AI**  
-![RAG](https://img.shields.io/badge/RAG-1C1C1C?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-1C1C1C?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-1C1C1C?style=flat-square&logo=huggingface&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-1C1C1C?style=flat-square) ![Mistral](https://img.shields.io/badge/Mistral-1C1C1C?style=flat-square)
+**Retrieval, Data & Automation**  
+![RAG](https://img.shields.io/badge/RAG-1C1C1C?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-1C1C1C?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-1C1C1C?style=flat-square&logo=huggingface&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-1C1C1C?style=flat-square) ![Mistral](https://img.shields.io/badge/Mistral-1C1C1C?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-1C1C1C?style=flat-square&logo=n8n&logoColor=white) ![Git](https://img.shields.io/badge/Git-1C1C1C?style=flat-square&logo=git&logoColor=white)
 
-**Backend & Automation**  
-![Python](https://img.shields.io/badge/Python-1C1C1C?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1C1C1C?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1C1C1C?style=flat-square&logo=docker&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1C1C1C?style=flat-square&logo=streamlit&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-1C1C1C?style=flat-square&logo=n8n&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-1C1C1C?style=flat-square&logo=sqlite&logoColor=white)
-
-**Foundations & Tools**  
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-1C1C1C?style=flat-square) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-1C1C1C?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-1C1C1C?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer_Vision-1C1C1C?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1C1C1C?style=flat-square) ![Git](https://img.shields.io/badge/Git-1C1C1C?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1C1C1C?style=flat-square&logo=github&logoColor=white)
+**Additional Learning Track**  
+PHP fundamentals · Laravel (currently developing practical skills)
 
 ## experience --education
 
@@ -102,5 +122,5 @@ FOCUS
 ---
 
 <div align="center">
-  <sub><code>BUILD WITH CURIOSITY · ENGINEER WITH DISCIPLINE · SHIP WITH PURPOSE</code></sub>
+  <sub><code>FROM INTERFACE TO INTELLIGENCE · BUILDING SOFTWARE END TO END</code></sub>
 </div>
