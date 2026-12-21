@@ -12,7 +12,7 @@
 
 ---
 
-## whoami — About Me
+## Who_Am_I — About Me
 
 I'm **Khalid Yahia Abdalla**, a Computer Science student at **Ain Shams University** interested in building complete software products where **AI engineering meets full-stack development**.
 
